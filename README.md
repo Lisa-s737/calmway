@@ -1,4 +1,4 @@
-# Navi 2.2.0
+# CalmWay
 
 A walking-only Python/Flet Android navigator. Geoapify supplies raster maps, geocoding, and online walking routes. Offline routes use A* over original OpenStreetMap nodes and ways. There is no vector-tile renderer, Overpass, route cache, or private backend.
 
