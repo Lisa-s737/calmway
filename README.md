@@ -1,7 +1,5 @@
 # CalmWay
 
-A walking-only Python/Flet Android navigator. Geoapify supplies raster maps, geocoding, and online walking routes. Offline routes use A* over original OpenStreetMap nodes and ways. There is no vector-tile renderer, Overpass, route cache, or private backend.
-
 ## About the Project
 CalmWay is an interdisciplinary pedestrian navigation application designed at the intersection of computer science, urban studies, and sensory-friendly design.
 While conventional map services optimize exclusively for minimum travel time—funnelling crowds along noisy, polluted avenues and historic streets—CalmWay prioritizes acoustic comfort, greenery, and architectural preservation. By gently redirecting foot traffic toward parks, residential alleys, and quieter historic lanes, the app protects both pedestrians sensitive to urban noise and fragile historical architecture from excessive wear.
