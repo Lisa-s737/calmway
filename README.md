@@ -1,6 +1,19 @@
 # CalmWay
 
 A walking-only Python/Flet Android navigator. Geoapify supplies raster maps, geocoding, and online walking routes. Offline routes use A* over original OpenStreetMap nodes and ways. There is no vector-tile renderer, Overpass, route cache, or private backend.
+About the Project
+CalmWay is an interdisciplinary pedestrian navigation application designed at the intersection of computer science, urban studies, and sensory-friendly design.
+While conventional map services optimize exclusively for minimum travel time—funnelling crowds along noisy, polluted avenues and historic streets—CalmWay prioritizes acoustic comfort, greenery, and architectural preservation. By gently redirecting foot traffic toward parks, residential alleys, and quieter historic lanes, the app protects both pedestrians sensitive to urban noise and fragile historical architecture from excessive wear.
+Pilot User Research (N = 54, Dec 2026)
+To validate the core routing logic before deployment, a pilot survey was conducted among 54 respondents:
+•	Nearly 70% of pedestrians stated they would willingly choose a calmer, greener walking route even if it takes up to 10 minutes longer than the fastest path.
+•	This empirical insight directly informs CalmWay's Quiet routing algorithm, which penalizes major roads while bounding detours within a 40% time/distance threshold.
+Visual Storytelling & Interface
+Beyond the routing engine, CalmWay features an original author-illustrated comic tracing a cross-continental journey from Toronto and Saint Petersburg through Istanbul, Abu Dhabi, Kyoto, and Amsterdam. Blending personal storytelling with urban design metaphors, the comic explores acoustic preservation, micromobility, and how algorithmic routing and cultural heritage protection come together to shape calmer cities of tomorrow.
+
+Future Roadmap
+•	Eco-Districts & Green Zones Tab: Dedicated exploration mode highlighting low-emission neighborhoods, botanical spaces, and quiet cultural corridors.
+•	Real-Time Crowd & Noise Estimation: Integrating time-of-day pedestrian density heuristics to dynamically adjust quiet route weights.
 
 ## Install
 
