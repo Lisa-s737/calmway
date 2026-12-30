@@ -83,6 +83,6 @@ Synthetic raw OSM files and mocked HTTP exercise long-distance routing, actual n
 
 ## Author & Mentorship
 
-- ## Elizaveta Belaia — Project Creator, Concept, UI/UX Design, Quiet-Routing Weight Logic, User Research ((N = 54)), and Visual Storytelling (Blueprint of Us).
+- **Elizaveta Belaia** - Project Creator, Concept, UI/UX Design, Quiet-Routing Weight Logic, User Research ((N = 54)), and Visual Storytelling (Blueprint of Us).
 
-- ## Denis_____ — Technical Mentorship & Software Engineering Support (Python / Flet implementation, on-device A* integration, and mobile packaging).
+- **Denis_____** — Technical Mentorship & Software Engineering Support (Python / Flet implementation, on-device A* integration, and mobile packaging).
