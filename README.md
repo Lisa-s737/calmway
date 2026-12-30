@@ -81,6 +81,8 @@ python -m unittest discover -s tests -v
 
 Synthetic raw OSM files and mocked HTTP exercise long-distance routing, actual node IDs, bridges, distinct crossing IDs, pedestrian barriers, walking directions, quiet mode, raw download and regional consent, online/offline separation, raster storage and the loopback server. No Geoapify key is required.
 
-Author & Mentorship
+## Author & Mentorship
+
 Elizaveta Belaia — Project Creator, Concept, UI/UX Design, Quiet-Routing Weight Logic, User Research ((N = 54)), and Visual Storytelling (Blueprint of Us).
+
 Technical Mentor Denis_____ — Technical Mentorship & Software Engineering Support (Python / Flet implementation, on-device A* integration, and mobile packaging).
